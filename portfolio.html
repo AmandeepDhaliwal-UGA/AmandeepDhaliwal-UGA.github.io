@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Amandeep Kaur Dhaliwal</title>
+  <meta name="description" content="Research portfolio of Amandeep Kaur Dhaliwal: machine learning with weather, climate, satellite, soil and terrain data for agriculture.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio | Amandeep Kaur Dhaliwal">
+  <meta property="og:description" content="Research portfolio of Amandeep Kaur Dhaliwal: machine learning with weather, climate, satellite, soil and terrain data for agriculture.">
+  <meta property="og:url" content="https://amandeepdhaliwal-uga.github.io/portfolio.html">
+  <meta property="og:image" content="https://amandeepdhaliwal-uga.github.io/assets/img/gallery/drone_flight.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://amandeepdhaliwal-uga.github.io/portfolio.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme.js"></script>
+  <style>
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+    .stat { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; }
+    .stat b { display: block; font-family: "Source Serif 4", Georgia, serif; font-size: 26px; font-weight: 500; color: var(--accent); line-height: 1.2; }
+    .stat span { font-size: 13px; color: var(--text-soft); }
+    .case { border: 1px solid var(--line); border-radius: 8px; padding: 26px 28px; margin-bottom: 26px; }
+    .case-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+    .case dl, .chapter-card dl { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 8px 18px; margin: 16px 0 0; font-size: 14.5px; }
+    .case dt, .chapter-card dt { color: var(--text-soft); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; padding-top: 3px; }
+    .case dd, .chapter-card dd { margin: 0; }
+    .flow { width: 100%; height: auto; margin: 18px 0 4px; }
+    .flow .box { fill: var(--bg-soft); stroke: var(--line); }
+    .flow .box-ac { fill: var(--accent-soft); stroke: var(--accent); }
+    .flow text { fill: var(--text); font-family: Inter, sans-serif; font-size: 12px; }
+    .flow .sub { fill: var(--text-soft); font-size: 10.5px; }
+    .flow .arrow { stroke: var(--text-soft); stroke-width: 1.4; fill: none; }
+    .flow .head { fill: var(--text-soft); }
+    .figpair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+    .figpair figure { margin: 0; }
+    .figpair img { width: 100%; display: block; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px; }
+    .figpair figcaption { font-size: 12.5px; color: var(--text-soft); margin-top: 6px; }
+    @media (max-width: 760px) { .figpair { grid-template-columns: 1fr; } }
+    /* dissertation roadmap */
+    .roadmap { display: grid; grid-template-columns: 3fr auto 1.2fr auto 1.2fr; gap: 14px; align-items: stretch; margin-top: 18px; }
+    .tier { background: #111; color: #eee; border-radius: 10px; padding: 16px 18px; border-top: 4px solid var(--gold); }
+    .tier h3 { color: #fff; font-size: 16px; margin: 0 0 2px; }
+    .tier .lvl { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+    .tier .chs { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 12px; }
+    .tier a.ch { display: block; background: #1d1d1d; border: 1px solid #333; border-radius: 8px; padding: 10px 12px; color: #eee; text-decoration: none; font-size: 13.5px; line-height: 1.35; }
+    .tier a.ch:hover { border-color: var(--gold); text-decoration: none; }
+    .tier a.ch b { display: block; color: var(--gold); font-family: "Source Serif 4", Georgia, serif; font-size: 22px; font-weight: 600; }
+    .tier .chs.one { grid-template-columns: 1fr; }
+    .rm-arrow { align-self: center; color: var(--gold); font-size: 22px; }
+    @media (max-width: 860px) { .roadmap { grid-template-columns: 1fr; } .rm-arrow { transform: rotate(90deg); justify-self: center; } }
+    /* chapter cards */
+    .chapter-card { border: 1px solid var(--line); border-radius: 10px; padding: 26px 28px; margin-bottom: 28px; scroll-margin-top: 80px; }
+    .ch-head { display: grid; grid-template-columns: 74px minmax(0,1fr) auto; gap: 16px; align-items: center; }
+    .ch-num { width: 64px; height: 64px; border-radius: 50%; background: #111; color: var(--gold); display: grid; place-items: center;
+              font-family: "Source Serif 4", Georgia, serif; font-size: 26px; font-weight: 600; border: 3px solid var(--gold); }
+    .ch-head h2 { margin: 0; font-size: 23px; }
+    .ch-head .kicker { font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+    .status { font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 20px; white-space: nowrap; }
+    .status.done { background: #111; color: var(--gold); }
+    .status.prog { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent); }
+    .question { font-family: "Source Serif 4", Georgia, serif; font-size: 18px; font-style: italic; margin: 16px 0 0; padding-left: 14px; border-left: 3px solid var(--gold); }
+    @media (max-width: 760px) { .ch-head { grid-template-columns: 64px minmax(0,1fr); } .ch-head .status { grid-column: 2; justify-self: start; } .chapter-card { padding: 20px; } }
+    /* report strip */
+    .report-strip { display: flex; gap: 14px; overflow-x: auto; padding: 6px 2px 12px; margin-top: 16px; scroll-snap-type: x mandatory; }
+    .report-strip img { height: 340px; width: auto; border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); scroll-snap-align: start; background: #fff; }
+    .figone img { width: 100%; display: block; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px; }
+    .figmap img { max-width: 720px; }
+    .report-strip img { background: #fff; }
+    .figone { margin: 18px 0 0; } .figone figcaption { font-size: 12.5px; color: var(--text-soft); margin-top: 6px; }
+    .figslot { border: 1px dashed var(--line); border-radius: 6px; padding: 18px; text-align: center; color: var(--text-soft); font-size: 13px; margin-top: 16px; }
+    @media (max-width: 760px) {
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .case { padding: 20px; }
+      .case dl, .chapter-card dl { grid-template-columns: 1fr; gap: 2px; }
+      .case dd, .chapter-card dd { margin-bottom: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Amandeep Kaur <b>Dhaliwal</b></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="storymap.html">Story map</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="publications.html">Publications &amp; talks</a>
+      <a href="cv.html">CV</a>
+      <div class="theme-switch" role="group" aria-label="Color theme">
+        <button type="button" data-theme-choice="classic" aria-pressed="false">Light</button>
+        <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+        <button type="button" data-theme-choice="colorblind" aria-pressed="false" title="Color-blind safe colors (Okabe–Ito palette)">Color-blind safe</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <p class="eyebrow">Research portfolio</p>
+    <h1>Predicting cotton quality and yield, from the whole Cotton Belt to a single field</h1>
+    <p class="serif" style="font-size:18px;line-height:1.7;max-width:800px;margin-top:14px">My dissertation links decades of public variety trials and open environmental data (satellite imagery, gridded weather, soils and terrain) to cotton seed quality, lint yield and fiber quality. It starts with the whole U.S. Cotton Belt, zooms in to individual commercial fields, and ends with reports growers can act on.</p>
+    <div class="stats">
+      <div class="stat"><b>4 chapters</b><span>from Belt-wide trials to within-field prediction</span></div>
+      <div class="stat"><b>39 sites</b><span>of public variety trials in 15 states, for the seed quality chapter</span></div>
+      <div class="stat"><b>2 states</b><span>of commercial fields sampled, Georgia and Texas</span></div>
+      <div class="stat"><b>5 awards</b><span>for research, presentations and AI projects, 2025–2026</span></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Dissertation at a glance</p>
+    <div class="roadmap">
+      <div class="tier"><span class="lvl">Belt-wide · USDA National Cotton Variety Test</span><h3>What drives cotton across the U.S. Cotton Belt?</h3>
+        <div class="chs">
+          <a class="ch" href="#ch1"><b>01</b>Cottonseed quality</a>
+          <a class="ch" href="#ch2"><b>02</b>Lint yield and variety response</a>
+          <a class="ch" href="#ch3"><b>03</b>Fiber quality</a>
+        </div></div>
+      <div class="rm-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="tier"><span class="lvl">Field level · GA and TX</span><h3>Within a field</h3>
+        <div class="chs one"><a class="ch" href="#ch4"><b>04</b>Pre-harvest fiber quality prediction</a></div></div>
+      <div class="rm-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="tier"><span class="lvl">Decision tools</span><h3>For growers</h3>
+        <div class="chs one"><a class="ch" href="#reports"><b><i class="fa-solid fa-file-lines" style="font-size:19px"></i></b>Automated grower reports</a></div></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Dissertation chapters</p>
+
+    <article class="chapter-card" id="ch1">
+      <div class="ch-head"><div class="ch-num">01</div><div><div class="kicker">Belt-wide · USDA NCVT</div><h2>Weather, soil and genetic drivers of cottonseed quality</h2></div><span class="status done">1st place, CANVAS 2026</span></div>
+      <p class="question">How much of cottonseed oil, protein and gossypol comes from the variety, and how much from weather and soil?</p>
+      <figure class="figone figmap"><img src="assets/img/portfolio/ncvt_sites_map.jpg" alt="Map of 39 National Cotton Variety Test sites across the U.S. Cotton Belt, colored by region and sized by years tested" loading="lazy">
+          <figcaption>The public USDA variety trial sites I study, 1998–2016, by region. Bigger dots were tested for more years.</figcaption></figure>
+      <dl>
+        <dt>What I'm building</dt><dd>A Belt-wide picture of how variety, weather and soil shape seed quality, to help breeders and seed buyers know what to expect in each region.</dd>
+        <dt>Data</dt><dd>Two decades of USDA National Cotton Variety Test seed data from 15 states, joined with daily weather and soil properties for every site.</dd>
+        <dt>Approach</dt><dd>Mixed models to split variation into variety, environment and their interaction, plus how weather and soil relate to each trait.</dd>
+        <dt>Output</dt><dd>1st place, Student Oral Competition (Fiber Crops), CANVAS 2026, Portland, OR; poster at the Beltwide Cotton Conferences 2027; manuscript in preparation.</dd>
+      </dl>
+      <div class="chips"><span>Linear mixed models</span><span>Genotype × environment</span><span>Daymet weather</span><span>Soil data</span><span>R</span></div>
+    </article>
+
+    <article class="chapter-card" id="ch2">
+      <div class="ch-head"><div class="ch-num">02</div><div><div class="kicker">Belt-wide · USDA NCVT</div><h2>Environmental yield potential and variety responsiveness for cotton lint yield</h2></div><span class="status done">3rd place, ASA–CSSA–SSSA 2025</span></div>
+      <p class="question">Where is cotton yield potential high, and which varieties respond best when conditions are good?</p>
+      <svg class="flow" style="margin-top:18px" viewBox="0 0 900 150" role="img" aria-labelledby="f2t">
+        <title id="f2t">Workflow: yield trials, weather and soils are joined by site and year, used to define yield potential classes and variety response, and turned into Cotton Belt maps</title>
+        <defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+        <rect class="box" x="4" y="20" width="150" height="26" rx="4"/><text x="16" y="37">NCVT lint yield</text>
+        <rect class="box" x="4" y="62" width="150" height="26" rx="4"/><text x="16" y="79">Daily weather</text>
+        <rect class="box" x="4" y="104" width="150" height="26" rx="4"/><text x="16" y="121">Soil properties</text>
+        <path class="arrow" d="M154,33 C178,33 178,75 200,75" marker-end="url(#ah2)"/>
+        <path class="arrow" d="M154,75 L200,75" marker-end="url(#ah2)"/>
+        <path class="arrow" d="M154,117 C178,117 178,75 200,75" marker-end="url(#ah2)"/>
+        <rect class="box" x="202" y="48" width="170" height="54" rx="4"/><text x="214" y="70">Join by site and year</text><text class="sub" x="214" y="88">growth-stage weather</text>
+        <path class="arrow" d="M372,70 C392,70 392,37 412,37" marker-end="url(#ah2)"/>
+        <path class="arrow" d="M372,80 C392,80 392,113 412,113" marker-end="url(#ah2)"/>
+        <rect class="box-ac" x="414" y="10" width="210" height="54" rx="4"/><text x="426" y="32">Yield potential classes</text><text class="sub" x="426" y="50">inference trees, Random Forest</text>
+        <rect class="box-ac" x="414" y="86" width="210" height="54" rx="4"/><text x="426" y="108">Variety responsiveness</text><text class="sub" x="426" y="126">linear mixed models</text>
+        <path class="arrow" d="M624,37 C644,37 644,70 664,70" marker-end="url(#ah2)"/>
+        <path class="arrow" d="M624,113 C644,113 644,80 664,80" marker-end="url(#ah2)"/>
+        <rect class="box" x="666" y="48" width="228" height="54" rx="4"/><text x="678" y="70">Cotton Belt maps</text><text class="sub" x="678" y="88">to support variety choice</text>
+      </svg>
+      <dl>
+        <dt>What I'm building</dt><dd>Maps of yield potential and variety response across the Cotton Belt, to help growers and breeders match varieties to places.</dd>
+        <dt>Data</dt><dd>Multi-decade NCVT lint yield trials across the U.S. Cotton Belt, with weather, soil and crop growth-stage data.</dd>
+        <dt>Approach</dt><dd>Conditional inference trees and Random Forest to define environmental yield potential (EYP) classes; mixed models to rate how strongly each variety responds to better environments; maps of both across the Belt.</dd>
+        <dt>Output</dt><dd>Beltwide Cotton Conferences 2026 (PhD Student Competition); 3rd place, ASA–CSSA–SSSA 2025; manuscript in preparation.</dd>
+      </dl>
+      <div class="chips"><span>Conditional inference trees</span><span>Random Forest</span><span>Mixed models</span><span>Geospatial mapping</span><span>R</span></div>
+    </article>
+
+    <article class="chapter-card" id="ch3">
+      <div class="ch-head"><div class="ch-num">03</div><div><div class="kicker">Belt-wide · USDA NCVT</div><h2>Weather, soil and genetic drivers of cotton fiber quality</h2></div><span class="status prog">In progress</span></div>
+      <p class="question">How do weather, soil and variety shape fiber length, strength, micronaire and uniformity across the Belt?</p>
+      <dl>
+        <dt>What I'm building</dt><dd>The same Belt-wide picture for fiber quality, so growers and breeders can look at seed, yield and fiber together.</dd>
+        <dt>Data</dt><dd>USDA NCVT fiber quality records, compiled from annual trial reports and joined with weather and soil data.</dd>
+        <dt>Approach</dt><dd>The same framework as Chapters 1 and 2, applied to fiber traits, so seed, yield and fiber can be compared across the same sites and years.</dd>
+        <dt>Status</dt><dd>Analysis under way.</dd>
+      </dl>
+      <div class="chips"><span>Data extraction</span><span>Fiber quality</span><span>Genotype × environment</span><span>R</span></div>
+    </article>
+
+    <article class="chapter-card" id="ch4">
+      <div class="ch-head"><div class="ch-num">04</div><div><div class="kicker">Field level · Georgia and Texas</div><h2>Forecasting within-field cotton fiber quality before harvest</h2></div><span class="status done">Beltwide 2027 oral</span></div>
+      <p class="question">Can open environmental data predict fiber quality inside a field, before the crop is harvested?</p>
+      <svg class="flow" style="margin-top:18px" viewBox="0 0 900 150" role="img" aria-labelledby="f1t">
+        <title id="f1t">Pipeline: open data sources, feature engineering, Random Forest with grouped validation, within-field quality maps, grower reports</title>
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+        <rect class="box" x="4" y="10" width="150" height="26" rx="4"/><text x="16" y="27">Sentinel-2 imagery</text>
+        <rect class="box" x="4" y="44" width="150" height="26" rx="4"/><text x="16" y="61">Daymet weather</text>
+        <rect class="box" x="4" y="78" width="150" height="26" rx="4"/><text x="16" y="95">SSURGO soils</text>
+        <rect class="box" x="4" y="112" width="150" height="26" rx="4"/><text x="16" y="129">DEM terrain</text>
+        <path class="arrow" d="M154,23 C175,23 175,75 196,75" marker-end="url(#ah)"/>
+        <path class="arrow" d="M154,57 C175,57 175,75 196,75" marker-end="url(#ah)"/>
+        <path class="arrow" d="M154,91 C175,91 175,75 196,75" marker-end="url(#ah)"/>
+        <path class="arrow" d="M154,125 C175,125 175,75 196,75" marker-end="url(#ah)"/>
+        <rect class="box" x="198" y="48" width="150" height="54" rx="4"/><text x="210" y="70">Feature engineering</text><text class="sub" x="210" y="88">growth-stage windows</text>
+        <path class="arrow" d="M348,75 L376,75" marker-end="url(#ah)"/>
+        <rect class="box-ac" x="378" y="48" width="160" height="54" rx="4"/><text x="390" y="70">Random Forest</text><text class="sub" x="390" y="88">field / year / state held out</text>
+        <path class="arrow" d="M538,75 L566,75" marker-end="url(#ah)"/>
+        <rect class="box" x="568" y="48" width="150" height="54" rx="4"/><text x="580" y="70">Within-field maps</text><text class="sub" x="580" y="88">length, micronaire, more</text>
+        <path class="arrow" d="M718,75 L746,75" marker-end="url(#ah)"/>
+        <rect class="box" x="748" y="48" width="146" height="54" rx="4"/><text x="760" y="70">Grower reports</text><text class="sub" x="760" y="88">automated in R</text>
+      </svg>
+      <figure class="figone"><img src="assets/img/portfolio/field_gndvi_elevation.jpg" alt="Example field maps: mean GNDVI vegetation index and elevation across one study field" loading="lazy">
+        <figcaption>Example predictor layers for one study field: crop vigor (mean GNDVI, left) and elevation (right). Field name and location withheld.</figcaption></figure>
+      <dl>
+        <dt>What I'm building</dt><dd>A tool that uses free public data to map fiber quality inside a field before harvest, so growers can plan ahead.</dd>
+        <dt>Data</dt><dd>Georeferenced boll samples on stratified grids in commercial fields across Georgia and Texas, linked to Sentinel-2 imagery, Daymet weather, SSURGO soils and terrain.</dd>
+        <dt>Approach</dt><dd>Random Forest with grouped cross-validation (whole fields, years and states held out) to test how well models transfer to new places; variable importance to find the environmental drivers.</dd>
+        <dt>My role</dt><dd>Led sampling design, field collection, the data pipeline, modeling and grower reporting.</dd>
+        <dt>Output</dt><dd>ICPA 2026 (oral), CANVAS 2026 (poster), Beltwide 2027 (oral, Jan 6, 2027); manuscript in preparation.</dd>
+      </dl>
+      <div class="chips"><span>Random Forest</span><span>Spatial cross-validation</span><span>Sentinel-2</span><span>Daymet</span><span>SSURGO</span><span>Data fusion</span><span>R</span></div>
+    </article>
+
+  </section>
+
+  <section>
+    <p class="eyebrow">From model to grower</p>
+    <article class="chapter-card" id="reports">
+      <div class="ch-head"><div class="ch-num"><i class="fa-solid fa-file-lines" style="font-size:22px"></i></div><div><div class="kicker">Software · 2024 – present</div><h2>Automated grower reporting system</h2></div><span class="status done">Delivered to every grower</span></div>
+      <p class="question">Model output only helps if a grower can read it in five minutes.</p>
+      <div class="report-strip" tabindex="0" aria-label="Pages from a real grower report, scroll sideways">
+        <img src="assets/img/portfolio/report/page1.jpg" alt="Report page 1: cover letter to the grower" loading="lazy">
+        <img src="assets/img/portfolio/report/page2.jpg" alt="Report page 2: highlights from the field" loading="lazy">
+        <img src="assets/img/portfolio/report/page5.jpg" alt="Report page 5: map of fiber strength across the field" loading="lazy">
+      </div>
+      <p class="muted" style="font-size:12.5px;margin:2px 0 0"><i class="fa-solid fa-lock"></i>&nbsp; Three pages from a real 2024 report; the field name and location are removed.</p>
+      <dl>
+        <dt>What I built</dt><dd>A parameterized R system that turns field data and model output into a 14-page report for every participating field in Georgia and Texas: terrain and soil maps, within-field maps of each fiber trait, comparisons with state benchmarks, and an overall cotton quality score.</dd>
+        <dt>Output</dt><dd>Reports delivered to every grower in the project, plus quarterly progress reports to Cotton Incorporated.</dd>
+      </dl>
+      <div class="chips"><span>R</span><span>Parameterized reports</span><span>Reproducible workflows</span><span>Decision support</span></div>
+    </article>
+  </section>
+
+  <section>
+    <p class="eyebrow">Hackathons and side projects</p>
+    <!-- GeoChallenge -->
+    <article class="case">
+      <div class="case-head">
+        <h2 style="margin:0;font-size:23px">Where the Fire Stopped: automated wildfire burn mapping</h2>
+        <span class="muted" style="font-size:13px">UGA–NC State GeoChallenge · Dec 2026</span>
+      </div>
+      <a href="https://storymaps.arcgis.com/stories/d5ca984c58aa40659d9ca05d388e39c9" target="_blank" rel="noopener" style="display:block;margin-top:16px">
+        <img src="assets/img/portfolio/geochallenge_fire_storymap.jpg" alt="Title screen of the ArcGIS story map Where the Fire Stopped, showing a burn perimeter in red over satellite imagery" loading="lazy" style="width:100%;border-radius:8px;border:1px solid var(--line);display:block"></a>
+      <dl>
+        <dt>Problem</dt><dd>After a wildfire, someone usually has to pick a burn threshold and draw the perimeter by hand, fire by fire, and a threshold that works in one landscape rarely works in another.</dd>
+        <dt>What we built</dt><dd>A Python workflow that takes an area and the fire dates, reads Sentinel-2 imagery directly from the Microsoft Planetary Computer, and returns a validated burn perimeter, its acreage and a report of every value used, with no hand-tuned thresholds. We ran it with identical settings on two very different fires, from Colorado canyons to a Florida marsh, and checked it against official MTBS perimeters.</dd>
+        <dt>Team</dt><dd>Amandeep Kaur Dhaliwal (UGA) and Titilayo Tajudeen (NC State).</dd>
+      </dl>
+      <p style="margin:14px 0 0"><a class="btn primary" href="https://storymaps.arcgis.com/stories/d5ca984c58aa40659d9ca05d388e39c9" target="_blank" rel="noopener">View the story map <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:11px"></i></a></p>
+      <div class="chips"><span>Sentinel-2</span><span>Python</span><span>Microsoft Planetary Computer</span><span>dNBR</span><span>ArcGIS StoryMaps</span></div>
+    </article>
+
+    <!-- Hackathons -->
+    <article class="case">
+      <div class="case-head">
+        <h2 style="margin:0;font-size:23px">Hackathons and challenges</h2>
+        <span class="muted" style="font-size:13px">2025 – 2026</span>
+      </div>
+      <dl>
+        <dt>Bayer</dt><dd>Bayer hackathon hosted at the University of Georgia (2025).</dd>
+        <dt>AgTech Hack</dt><dd>Winning team at CANVAS 2026 (details below).</dd>
+      </dl>
+    </article>
+
+    <!-- Project 5 -->
+    <article class="case">
+      <div class="case-head">
+        <h2 style="margin:0;font-size:23px">Cattle digital twin</h2>
+        <span class="muted" style="font-size:13px">AgTech Hack 2026 · Winner</span>
+      </div>
+      <dl>
+        <dt>Event</dt><dd>AgTech Hack 2026 at CANVAS 2026 (ASA–CSSA–SSSA), Portland, OR.</dd>
+        <dt>What we built</dt><dd>With my team, The Cowculators, a digital-twin prototype for cattle, built and presented within the hackathon.</dd>
+        <dt>Output</dt><dd>Winning team, AgTech Hack 2026.</dd>
+      </dl>
+    </article>
+  </section>
+
+  <section>
+    <p class="eyebrow">Collaborative publications</p>
+    <div class="grid-2">
+      <div class="area">
+        <h3>Peanut yield and grade with explainable AI</h3>
+        <p>Machine learning with management, climate, and remote sensing data, interpreted with explainable AI. <a href="https://doi.org/10.1016/j.compag.2025.111270" target="_blank" rel="noopener">Computers and Electronics in Agriculture, 2026</a></p>
+      </div>
+      <div class="area">
+        <h3>Geospatializing cotton fiber quality</h3>
+        <p>Spatial mapping of fiber quality toward on-farm traceability and predictability. <a href="https://doi.org/10.1007/s11119-026-10332-x" target="_blank" rel="noopener">Precision Agriculture, 2026</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Technical toolkit</p>
+    <div class="grid-3">
+      <div class="area"><h3>Machine learning</h3><p>Random Forest, conditional inference trees, spatial and grouped cross-validation, variable importance</p></div>
+      <div class="area"><h3>Statistics</h3><p>Linear mixed models, genotype-by-environment analysis, spatial statistics, experimental design</p></div>
+      <div class="area"><h3>Earth observation and GIS</h3><p>Sentinel-2, Google Earth Engine, Daymet, SSURGO, DEM terrain, UAS multispectral, ArcGIS Pro, QGIS</p></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Amandeep Kaur Dhaliwal</span>
+    <span>University of Georgia · Athens, GA</span>
+  </div>
+</footer>
+
+</body>
+</html>
